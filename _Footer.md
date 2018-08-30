@@ -1,3 +1,22 @@
+# Git
+* Git init // create local git repo
+* Git config —global user.name “Your Name”
+* Git config —global user.email you@example.com
+
+Create “.gitignore” file in repo dir // the “.” Is important
+Insert (nano) //those files wont be pushed to the repo
+*.pyc
+*~
+__pycache__
+myvenv
+db.sqlite3
+/static
+.DS_Store
+* Git status
+* Git add —all
+* Git commit -m “My first commit”
+* Git remote add origin https://github.com/Joogibaer/DjangoBlog.git
+* Git push -u origin master
 
 # Terminal for Django
 
