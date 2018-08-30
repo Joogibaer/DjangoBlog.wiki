@@ -2,7 +2,7 @@
 create local git repo
 > Git init    
 
-> Git config —global user.name “Your Name”`
+> Git config —global user.name “Your Name”
 
 > Git config —global user.email you@example.com
 
@@ -18,10 +18,15 @@ Insert (nano) //those files wont be pushed to the repo
 * .DS_Store
 
 > Git status
+
 > Git add —all
+
 > Git commit -m “My first commit”
+
 > Git remote add origin https://github.com/Joogibaer/DjangoBlog.git
+
 > Git push -u origin master
+
 
 # Terminal for Django
 
