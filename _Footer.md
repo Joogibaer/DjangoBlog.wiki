@@ -6,13 +6,14 @@
 Create “.gitignore” file in repo dir // the “.” Is important
 Insert (nano) //those files wont be pushed to the repo
 
-*.pyc
-*~
-__pycache__
-myvenv
-db.sqlite3
-/static
-.DS_Store
+>  *.pyc
+> *~
+> __pycache__
+> myvenv
+> db.sqlite3
+> /static
+> .DS_Store
+
 * Git status
 * Git add —all
 * Git commit -m “My first commit”
