@@ -50,8 +50,9 @@ installs createt migration
 # Python anywhere
 
 Bash console
-* cd ~/http://baertschi.pythonanywhere.com/
-* git pull
+> cd ~/http://baertschi.pythonanywhere.com/
+
+> git pull
 
 # Open Django Shell
 > python manage.py shell
