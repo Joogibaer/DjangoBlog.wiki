@@ -1,5 +1,5 @@
 # Git
-`> Git init  // create local git repo`
+` Git init`  > create local git repo
 
 > Git config —global user.name “Your Name”
 
