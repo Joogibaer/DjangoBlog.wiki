@@ -4,7 +4,6 @@
 * Git config —global user.email you@example.com
 
 Create “.gitignore” file in repo dir // the “.” Is important
-
 Insert (nano) //those files wont be pushed to the repo
 
 *.pyc
