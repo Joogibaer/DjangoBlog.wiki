@@ -69,6 +69,34 @@ Bash console
 
 > Post.objects.create(author=me, title='Sample title', text='Test')
 
+Filter by author
+> Post.objects.filter(author=me)
+
+Filter by title
+> Post.objects.filter(title__contains='title')
+
+Filter by Publish date
+> from django.utils import timezone
+
+> Post.objects.filter(published_date__lte=timezone.now())
+
+Get instance of Post
+> post = Post.objects.get(title="Sample title")
+
+Publish active instance
+> post.publish()
+
+Ordering by create date
+> Post.objects.order_by('created_date')
+
+Ordering by add date
+> Post.objects.order_by('-created_date')
+
+exit
+> exit()
+
+Chaining QuerySet
+> Post.objects.filter(published_date__lte=timezone.now()).order_by('published_date')
 # Source
 ## Fusionchart + Django DB
 https://stackoverflow.com/questions/3984849/python-sample-programs-for-fusioncharts-to-integrate-with-mysql
