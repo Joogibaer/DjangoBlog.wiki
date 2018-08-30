@@ -27,7 +27,7 @@ Insert (nano) //those files wont be pushed to the repo
 
 > Git push -u origin master
 
-
+***
 # Terminal for Django
 create new virtual environment
 > python3 -m venv myvenv 
@@ -47,6 +47,7 @@ migrat new model (make sure you add the new app in mystic/settings.pyInstalled_a
 installs createt migration
 > python manage.py migrate blog 
 
+***
 # Python anywhere
 
 Bash console
@@ -54,7 +55,9 @@ Bash console
 
 > git pull
 
+***
 # Open Django Shell
+## QuerySet
 > python manage.py shell
 
 > from blog.models import Post
@@ -98,7 +101,7 @@ Chaining QuerySet
 exit
 > exit()
 
-
+***
 # Source
 Fusionchart + Django DB<br/>
 https://stackoverflow.com/questions/3984849/python-sample-programs-for-fusioncharts-to-integrate-with-mysql<br/>
