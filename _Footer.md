@@ -11,7 +11,7 @@ Insert (nano) //those files wont be pushed to the repo
 
 *  *.pyc
 * *~
-* __pycache__
+* ``__pycache__``
 * myvenv
 * db.sqlite3
 * /static
