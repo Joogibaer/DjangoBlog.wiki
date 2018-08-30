@@ -9,13 +9,13 @@ create local git repo
 Create “.gitignore” file in repo dir // the “.” Is important
 Insert (nano) //those files wont be pushed to the repo
 
-``*.pyc``<br/>
-``*~``<br/>
-``__pycache__``<br/>
-``myvenv``<br/>
-``db.sqlite3``<br/>
-``/static``<br/>
-``.DS_Store``<br/>
+* ``*.pyc``<br/>
+* ``*~``<br/>
+* ``__pycache__``<br/>
+* ``myvenv``<br/>
+* ``db.sqlite3``<br/>
+* ``/static``<br/>
+* ``.DS_Store``<br/>
 
 > Git status
 
