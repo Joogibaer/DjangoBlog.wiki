@@ -92,11 +92,13 @@ Ordering by create date
 Ordering by add date
 > Post.objects.order_by('-created_date')
 
+Chaining QuerySet
+> Post.objects.filter(published_date__lte=timezone.now()).order_by('published_date')
+
 exit
 > exit()
 
-Chaining QuerySet
-> Post.objects.filter(published_date__lte=timezone.now()).order_by('published_date')
+
 # Source
 ## Fusionchart + Django DB
 https://stackoverflow.com/questions/3984849/python-sample-programs-for-fusioncharts-to-integrate-with-mysql
