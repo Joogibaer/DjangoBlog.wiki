@@ -29,13 +29,18 @@ Insert (nano) //those files wont be pushed to the repo
 
 
 # Terminal for Django
-
-> python3 -m venv myvenv //create new virtual environment
-> source myvenv/bin/activate //starts virtual envirnoment
-> python manage.py runserver // run server
-> python manage.py startapp blog. //create a new app called blog
-> python manage.py makemigrations blog // magrat new model (make sure you add the new app in mystic/settings.pyInstalled_apps
-> python manage.py migrate blog //installs createt migration
+create new virtual environment
+> python3 -m venv myvenv 
+starts virtual envirnoment
+> source myvenv/bin/activate 
+run server
+> python manage.py runserver 
+create a new app called blog
+> python manage.py startapp blog. 
+migrat new model (make sure you add the new app in mystic/settings.pyInstalled_apps
+> python manage.py makemigrations blog 
+installs createt migration
+> python manage.py migrate blog 
 
 # Python anywhere
 
