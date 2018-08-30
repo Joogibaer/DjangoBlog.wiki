@@ -1,33 +1,33 @@
 # Git
-* Git init // create local git repo
-* Git config —global user.name “Your Name”
-* Git config —global user.email you@example.com
+> Git init // create local git repo
+> Git config —global user.name “Your Name”
+> Git config —global user.email you@example.com
 
 Create “.gitignore” file in repo dir // the “.” Is important
 Insert (nano) //those files wont be pushed to the repo
 
->  *.pyc
-> *~
-> __pycache__
-> myvenv
-> db.sqlite3
-> /static
-> .DS_Store
+*  *.pyc
+* *~
+* __pycache__
+* myvenv
+* db.sqlite3
+* /static
+* .DS_Store
 
-* Git status
-* Git add —all
-* Git commit -m “My first commit”
-* Git remote add origin https://github.com/Joogibaer/DjangoBlog.git
-* Git push -u origin master
+> Git status
+> Git add —all
+> Git commit -m “My first commit”
+> Git remote add origin https://github.com/Joogibaer/DjangoBlog.git
+> Git push -u origin master
 
 # Terminal for Django
 
-* python3 -m venv myvenv //create new virtual environment
-* source myvenv/bin/activate //starts virtual envirnoment
-* python manage.py runserver // run server
-* python manage.py startapp blog. //create a new app called blog
-* python manage.py makemigrations blog // magrat new model (make sure you add the new app in mystic/settings.pyInstalled_apps
-* python manage.py migrate blog //installs createt migration
+> python3 -m venv myvenv //create new virtual environment
+> source myvenv/bin/activate //starts virtual envirnoment
+> python manage.py runserver // run server
+> python manage.py startapp blog. //create a new app called blog
+> python manage.py makemigrations blog // magrat new model (make sure you add the new app in mystic/settings.pyInstalled_apps
+> python manage.py migrate blog //installs createt migration
 
 # Python anywhere
 
