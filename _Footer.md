@@ -1,8 +1,10 @@
 # Git
 create local git repo
-> Git init <br/>
-> Git config —global user.name “Your Name”<br/>
-> Git config —global user.email you@example.com<br/>
+> Git init
+
+> Git config —global user.name “Your Name”
+
+> Git config —global user.email you@example.com
 
 Create “.gitignore” file in repo dir // the “.” Is important
 Insert (nano) //those files wont be pushed to the repo
