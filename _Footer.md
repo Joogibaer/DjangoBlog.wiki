@@ -54,13 +54,19 @@ Bash console
 * git pull
 
 # Open Django Shell
-* python manage.py shell
-* from blog.models import Post
-* Post.objects.all() 
-* from django.contrib.auth.models import User
-* User.objects.all() 
-* me = User.objects.get(username=‘admin’)
-* Post.objects.create(author=me, title='Sample title', text='Test')
+> python manage.py shell
+
+> from blog.models import Post
+
+> Post.objects.all() 
+
+> from django.contrib.auth.models import User
+
+> User.objects.all() 
+
+> me = User.objects.get(username=‘admin’)
+
+> Post.objects.create(author=me, title='Sample title', text='Test')
 
 # Source
 ## Fusionchart + Django DB
