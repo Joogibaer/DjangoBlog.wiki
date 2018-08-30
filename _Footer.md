@@ -9,9 +9,10 @@
 * python manage.py migrate blog //installs createt migration
 
 # Python anywhere
+
 Bash console
-cd ~/<your-pythonanywhere-username>.pythonanywhere.com
-git pull
+* cd ~/http://baertschi.pythonanywhere.com/
+* git pull
 
 # Open Django Shell
 * python manage.py shell
