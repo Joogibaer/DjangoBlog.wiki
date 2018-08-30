@@ -100,12 +100,12 @@ exit
 
 
 # Source
-## Fusionchart + Django DB
+Fusionchart + Django DB<br/>
 https://stackoverflow.com/questions/3984849/python-sample-programs-for-fusioncharts-to-integrate-with-mysql
 
-## Django Webpage with bootstrap with db integration
-https://www.youtube.com/watch?v=k4F5GMA5IoQ
-## or
-https://www.youtube.com/watch?v=B4Vmm3yZPgc
-## Django Blog tutorial
+Django Webpage with bootstrap with db integration<br/>
+https://www.youtube.com/watch?v=k4F5GMA5IoQ<br/>
+or<br/>
+https://www.youtube.com/watch?v=B4Vmm3yZPgc<br/>
+Django Blog tutorial<br/>
 https://tutorial.djangogirls.org/en/django_orm/
