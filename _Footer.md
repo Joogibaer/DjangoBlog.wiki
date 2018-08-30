@@ -1,5 +1,5 @@
 
-
+# Terminal for Django
 
 * python3 -m venv myvenv //create new virtual environment
 * source myvenv/bin/activate //starts virtual envirnoment
