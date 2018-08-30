@@ -31,3 +31,5 @@ https://stackoverflow.com/questions/3984849/python-sample-programs-for-fusioncha
 https://www.youtube.com/watch?v=k4F5GMA5IoQ
 ## or
 https://www.youtube.com/watch?v=B4Vmm3yZPgc
+## Django Blog toturial
+https://tutorial.djangogirls.org/en/django_orm/
