@@ -59,6 +59,9 @@ Download new version from GIT
 start virtual envirnoment
 > workon baertschi.pythonanywhere.com
 
+Static file Error
+> python manage.py collectstatic
+
 Restarting Django
 > touch /var/www/your_domain_wsgi.py
 
