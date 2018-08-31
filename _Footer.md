@@ -53,7 +53,14 @@ installs createt migration
 Bash console
 > cd ~/http://baertschi.pythonanywhere.com/
 
+Download new version from GIT
 > git pull
+
+start virtual envirnoment
+> workon baertschi.pythonanywhere.com
+
+Restarting Django
+> touch /var/www/your_domain_wsgi.py
 
 ***
 # Open Django Shell
