@@ -62,9 +62,10 @@ start virtual envirnoment
 Static file Error
 > python manage.py collectstatic
 
->STATIC_URL = '/static/'
->PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
->STATIC_ROOT = os.path.join('static')
+Add ind setting.py
+> STATIC_URL = '/static/' . 
+> PROJECT_DIR = os.path.dirname(os.path.abspath(__file__)) . 
+> STATIC_ROOT = os.path.join('static') . 
 
 Restarting Django
 > touch /var/www/your_domain_wsgi.py
